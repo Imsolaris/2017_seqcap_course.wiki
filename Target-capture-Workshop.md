@@ -8,14 +8,12 @@ http://www.forbio.uio.no/events/courses/2017/target_capture.html
 The following project will have separated directories for each topic covered on the course, and it is meant to go a bit beyond the course with links. 
 The project is meant to be a collaboration for all participants in this workshop, please fill free to complete/complement information, even after the course finishes. 
 
-###Topics
+_**###Topics**_
 * Bash - Introduction  and Albiorix cluster
 * What	do the	results	look like?
 * Bait design, orthology assessment
 * De novo assembly
-
-
-
- 
-   
-
+* Identifying target regions, building alignments
+* Phyluce pipeline
+* Reference-based assembly, BAM files, phasing, SNP
+* Reference-based assembly, from BAM files to allele alignments
