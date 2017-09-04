@@ -20,6 +20,5 @@ _##Please check the following links for more information_
 Document with quick explanation of Target sequencing
 https://www.illumina.com/techniques/sequencing/dna-sequencing/targeted-resequencing/targeted-panels.html
 
-Really available probes kits/ UCEs
-http://ultraconserved.org
+Readly available probes kits/UCEs: http://ultraconserved.org
 
