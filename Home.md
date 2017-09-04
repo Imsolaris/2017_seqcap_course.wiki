@@ -8,6 +8,9 @@ The following project will have separated page for each topic covered on the cou
 The project is meant to be a collaborative between all participants in this workshop, please fill free to complete/complement information, even after the course finishes. 
 
 _**###Topics**_
+
+* [00 Illumina sequencing and target capture?](https://github.com/Imsolaris/2017_seqcap_course/wiki/00-Introduction---Before-starting)
+
 * [01 Bash Introduction and Albiorix cluster](https://github.com/Imsolaris/2017_seqcap_course/wiki/01_Bash--Introduction--and-Albiorix-cluster) 
 
 * [02 What do the results look like?](https://github.com/Imsolaris/2017_seqcap_course/wiki/02-What-do-the-results-look-like%)
