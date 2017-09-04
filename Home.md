@@ -4,8 +4,8 @@ This project aims to compile information about the practicals/tutorials from the
 
 **## Organization**
 
-The following project will have separated page for each topic covered on the course, and it is meant to go a bit beyond the course with links, and, possible code/scripts. 
-The project is meant to be a collaborative between all participants in this workshop, please fill free to complete/complement information, even after the course finishes. 
+The following project will have separated page for each topic covered on the course, and it is meant to go a bit beyond the course with links, and, possibly code/scripts. 
+The project is meant to be a collaborative between all participants in the workshop, please feel free to complete/complement information, even after the course finishes. 
 
 _**###Topics**_
 
