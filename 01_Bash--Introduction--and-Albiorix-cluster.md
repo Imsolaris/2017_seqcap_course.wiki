@@ -16,6 +16,8 @@ list of directories and files
 
 `ls` - list all names of files and directories in working directory.
 
+`ls -a` - list all names of files and directories in working directory, including hidden files.
+
 `ls -l` the flag `-l` gives the names and more information, such as: types of file; permissions; number of hard links;  size; or last-modified date and filename.
 
 Entering and leaving folders
@@ -26,11 +28,20 @@ Entering and leaving folders
 
 `cd ..` - leaving the directory for the directory contaning the previous directory  
 
-Removing folder or file 
+Removing file or directory 
 
+`rm file_a` - removes file_a
 
+`rm -r directory1` - removes the directory1, note that the flag "recursively"  `-r` allows to remove directories
 
 creating file 
+
+`touch my_file` - creates empty file named "my_file"
+
+`echo hello world > my_file` - creates a file named "my_file" with "Hello world inside"
+
+`"program_">  output_file` - creates a file names "output_file" with the output of the "program_a" instead of printing it on the command line
+ 
 
 change names 
 
