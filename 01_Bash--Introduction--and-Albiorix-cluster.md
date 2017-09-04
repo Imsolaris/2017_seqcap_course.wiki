@@ -94,6 +94,8 @@ copy files with `scp` command: `scp -r stud*XX*@albiorix.bioenv.gu.se:/home/stud
 
 `scp -r directory1 stud*XX*@albiorix.bioenv.gu.se:/home/stud*XX*`- copies the "directory1" from the computer to the cluster
 
+Another hypothesis is to use a graphical interface software to connect servers, such as: [Cyberduck](https://cyberduck.io/?l=en)
+
 [_Manual for Albiorix_](http://albiorix.bioenv.gu.se/web/site/manual.html)
 
-[_Tutorials_](https://github.com/The-Bioinformatics-Group/Albiorix/wiki/Tutorials)
+[_Albiorix Tutorials_](https://github.com/The-Bioinformatics-Group/Albiorix/wiki/Tutorials)
