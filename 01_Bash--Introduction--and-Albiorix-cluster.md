@@ -69,7 +69,7 @@ The script as the following structure
 
 `#This will be read as comment and not as command`
 
-`echo hello world'
+`echo hello world`
 
 and to run the script, simply do `bash script_name.sh` or ` script_name.sh` in the command line 
 
@@ -80,7 +80,17 @@ http://www.tldp.org/LDP/Bash-Beginners-Guide/html/
 http://tldp.org/HOWTO/Bash-Prog-Intro-HOWTO.html
 http://www.bash.academy
 
+**_Albiorix cluster_**
 
-**_Alborix cluster_**
+Albiorix cluster was created in 2007 by Gothenburg University, Department of Plant and Environmental Sciences (now BioEnv).
+Despite the some specificity of this cluster, and to be restricted to whom works or studies at Gothenburg University, there are some things that it has in common with other clusters, namely: 
 
-_Manual Alborix_
+Login with the command `ssh`: `ssh User_name@albiorix.bioenv.gu.se`
+
+copy files with 'scp' command: `scp -r stud*XX*@albiorix.bioenv.gu.se:/home/stud*XX*/directory1 .` - copies a file or directory from the cluster to the computer
+
+`scp -r directory1 stud*XX*@albiorix.bioenv.gu.se:/home/stud*XX*`- copies the "directory1" from the computer to the cluster
+
+[_Manual for Albiorix_](http://albiorix.bioenv.gu.se/web/site/manual.html)
+
+[_Tutorials_](https://github.com/The-Bioinformatics-Group/Albiorix/wiki/Tutorials)
