@@ -2,7 +2,7 @@
 
 ![Bash...ing](https://www.shareicon.net/data/128x128/2016/06/19/603891_prog_512x512.png)
 
-**Note:** If you are working on win environment, you will need a bash shell, such as: [MobaXtrem](http://mobaxterm.mobatek.net) or [Cygwin](https://www.cygwin.com)
+**Note:** If you are working in win environment, you will need to install a bash shell, such as: [MobaXtrem](http://mobaxterm.mobatek.net) or [Cygwin](https://www.cygwin.com)
 
 **_Bash Basic cookbook_**
 
