@@ -1,10 +1,37 @@
 **_What is BASH_**
 
-![Bash...ing](http://ouapi.com/run/static/img/bash.svg?etag=URlPDZTJ)
+![Bash...ing](https://www.shareicon.net/data/128x128/2016/06/19/603891_prog_512x512.png)
 
 _BASH Basic cookbook_
 
-_BASH "Advanced"_
+Check full path to working directory
+
+`pwd`
+
+Make a directory
+
+`mkdir`
+
+list of directories and files
+
+`ls` - list all names of files and directories in working directory
+
+
+
+
+entering and entering folders
+
+removing folder or file 
+
+creating file 
+
+change names 
+
+change folder name 
+
+copy/moving files
+
+
 
 _BASH scripts_
 
