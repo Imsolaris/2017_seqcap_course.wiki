@@ -8,11 +8,11 @@ Check full path to working directory
 
 `pwd`
 
-Make a directory
+**Make a directory**
 
 `mkdir`
 
-list of directories and files
+**list of directories and files**
 
 `ls` - list all names of files and directories in working directory.
 
@@ -20,7 +20,7 @@ list of directories and files
 
 `ls -l` the flag `-l` gives the names and more information, such as: types of file; permissions; number of hard links;  size; or last-modified date and filename.
 
-Entering and leaving folders
+**Entering and leaving folders**
 
 `cd directory_true_path` - Entering
 
@@ -28,13 +28,13 @@ Entering and leaving folders
 
 `cd ..` - leaving the directory for the directory contaning the previous directory  
 
-Removing file or directory 
+**Removing file or directory **
 
 `rm file_a` - removes file_a
 
 `rm -r directory1` - removes the directory1, note that the flag "recursively"  `-r` allows to remove directories
 
-creating file 
+**creating file **
 
 `touch my_file` - creates empty file named "my_file"
 
@@ -42,14 +42,17 @@ creating file
 
 `"program_">  output_file` - creates a file names "output_file" with the output of the "program_a" instead of printing it on the command line
  
+**changing names **
 
-change names 
+`mv file1 file2` - file1 is now called file2
 
-change folder name 
+`mv -r directory1 directory2` - Directory1 is now called Directory2
 
-copy/moving files
+`mv file1 directory1` - moves file1 to directory1 
 
+**copy/moving files**
 
+`cp full_path_directory1`
 
 _BASH scripts_
 
