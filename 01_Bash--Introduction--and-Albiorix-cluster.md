@@ -13,7 +13,9 @@ _Links for questions (not just BASH)_
 **_Command line_**
 
 _Bash shell for win_
+
 *[MobaXtrem](http://mobaxterm.mobatek.net)
+
 *[Cygwin](https://www.cygwin.com)
 
 **_Alborix cluster_**
