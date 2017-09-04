@@ -66,8 +66,10 @@ Bash is a language, therefore it is possible to creat scripts, in a text file to
 The script as the following structure 
 
 `#!/bin/bash`
+
 `#This will be read as comment and not as command`
-echo hello world'
+
+`echo hello world'
 
 and to run the script, simply do `bash script_name.sh` or ` script_name.sh` in the command line 
 
