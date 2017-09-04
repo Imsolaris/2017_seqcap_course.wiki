@@ -1,4 +1,4 @@
-_# What is Illumina sequencing _
+**_# What is Illumina sequencing _**
 
 It is a Next Generation Sequencing technique, or more accurately an high-troughput sequencing technique capable of sequencing a huge mouth of small DNA fragments in parallel. 
 
@@ -11,7 +11,7 @@ illumina sequencing technology Update:
 https://youtu.be/fCd6B5HRaZ8
 
 
-_# What is target capturing_
+**_# What is target capturing_**
 
 ..
 ...
