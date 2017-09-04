@@ -90,7 +90,7 @@ Despite the some specificity of this cluster, and to be restricted to whom works
 
 Login with the command `ssh`: `ssh User_name@albiorix.bioenv.gu.se`
 
-copy files with 'scp' command: `scp -r stud*XX*@albiorix.bioenv.gu.se:/home/stud*XX*/directory1 .` - copies a file or directory from the cluster to the computer
+copy files with `scp` command: `scp -r stud*XX*@albiorix.bioenv.gu.se:/home/stud*XX*/directory1 .` - copies a file or directory from the cluster to the computer
 
 `scp -r directory1 stud*XX*@albiorix.bioenv.gu.se:/home/stud*XX*`- copies the "directory1" from the computer to the cluster
 
