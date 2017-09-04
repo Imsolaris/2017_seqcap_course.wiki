@@ -12,11 +12,7 @@ _Links for questions (not just BASH)_
 
 **_Command line_**
 
-_Bash shell for win_
-
-*[MobaXtrem](http://mobaxterm.mobatek.net)
-
-*[Cygwin](https://www.cygwin.com)
+_Bash shell for win (e.g.) : _ [MobaXtrem](http://mobaxterm.mobatek.net) or [Cygwin](https://www.cygwin.com)
 
 **_Alborix cluster_**
 
