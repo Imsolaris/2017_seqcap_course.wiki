@@ -76,8 +76,11 @@ and to run the script, simply do `bash script_name.sh` or ` script_name.sh` in t
 _Other tutorials/courses_
 
 https://ryanstutorials.net/bash-scripting-tutorial/
+
 http://www.tldp.org/LDP/Bash-Beginners-Guide/html/
+
 http://tldp.org/HOWTO/Bash-Prog-Intro-HOWTO.html
+
 http://www.bash.academy
 
 **_Albiorix cluster_**
