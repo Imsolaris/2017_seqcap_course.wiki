@@ -1,0 +1,21 @@
+**# What is this project about**
+
+This project aims to compile information about the practicals/tutorials from the course Target capture for HTS sequencing, by ForBio at Gothenburg University (4th-8th of September) 
+http://www.forbio.uio.no/events/courses/2017/target_capture.html
+
+**## Organization**
+
+The following project will have separated directories for each topic covered on the course, and it is meant to go a bit beyond the course with links. 
+The project is meant to be a collaboration for all participants in this workshop, please fill free to complete/complement information, even after the course finishes. 
+
+###Topics
+* Bash - Introduction  and Albiorix cluster
+* What	do the	results	look like?
+* Bait design, orthology assessment
+* De novo assembly
+
+
+
+ 
+   
+
