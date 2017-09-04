@@ -2,7 +2,7 @@
 
 ![Bash...ing](https://www.shareicon.net/data/128x128/2016/06/19/603891_prog_512x512.png)
 
-_BASH Basic cookbook_
+**_BASH Basic cookbook_**
 
 Check full path to working directory
 
@@ -14,14 +14,21 @@ Make a directory
 
 list of directories and files
 
-`ls` - list all names of files and directories in working directory
+`ls` - list all names of files and directories in working directory.
+
+`ls -l` the flag `-l` gives the names and more information, such as: types of file; permissions; number of hard links;  size; or last-modified date and filename.
+
+Entering and leaving folders
+
+`cd directory_true_path` - Entering
+
+`cd directory_relative_path` - also Entering
+
+`cd ..` - leaving the directory for the directory contaning the previous directory  
+
+Removing folder or file 
 
 
-
-
-entering and entering folders
-
-removing folder or file 
 
 creating file 
 
