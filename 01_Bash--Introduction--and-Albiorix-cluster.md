@@ -65,8 +65,8 @@ _Bash scripts_
 Bash is a language, therefore it is possible to creat scripts, in a text file to run the commands, instead of write it directly on the command line. This allows one to save the scripts as documentations of a certain analysis. 
 The script as the following structure 
 
-`#!/bin/bash
-#This will be read as comment and not as command 
+`#!/bin/bash`
+`#This will be read as comment and not as command`
 echo hello world'
 
 and to run the script, simply do `bash script_name.sh` or ` script_name.sh` in the command line 
