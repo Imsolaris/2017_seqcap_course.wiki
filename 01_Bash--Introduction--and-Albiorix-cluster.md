@@ -12,11 +12,10 @@ _Links for questions (not just BASH)_
 
 **_Command line_**
 
-_Windows software_
-_Linux/Mac software_
+_Bash shell for win_
+*[MobaXtrem](http://mobaxterm.mobatek.net)
+*[Cygwin](https://www.cygwin.com)
 
+**_Alborix cluster_**
 
-
-**_Albiorix cluster_**
-
-_Troubleshooting Albiorix_
+_Manual Alborix_
