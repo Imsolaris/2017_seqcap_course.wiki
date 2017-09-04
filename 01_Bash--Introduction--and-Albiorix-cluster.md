@@ -1,6 +1,6 @@
 **_What is BASH_**
 
-![Bash...ing](https://upload.wikimedia.org/wikipedia/commons/e/e7/Bash_screenshot.png)
+![Bash...ing](http://ouapi.com/run/static/img/bash.svg?etag=URlPDZTJ)
 
 _BASH Basic cookbook_
 
