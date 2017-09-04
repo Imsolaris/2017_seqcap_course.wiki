@@ -12,9 +12,9 @@ _**###Topics**_
 
 * [02 What do the results look like?](https://github.com/Imsolaris/2017_seqcap_course/wiki/02-What-do-the-results-look-like%)
 
-* [03 Bait design, orthology assessment] (https://github.com/Imsolaris/2017_seqcap_course/wiki/03-Bait-design,-orthology-assessment)
+* [03 Bait design, orthology assessment](https://github.com/Imsolaris/2017_seqcap_course/wiki/03-Bait-design,-orthology-assessment)
 
-* [04 De novo assembly] (https://github.com/Imsolaris/2017_seqcap_course/wiki/04-Identifying-target-regions,-building-alignments)
+* [04 De novo assembly](https://github.com/Imsolaris/2017_seqcap_course/wiki/04-Identifying-target-regions,-building-alignments)
 
 * [05 Identifying target regions, building alignments](https://github.com/Imsolaris/2017_seqcap_course/wiki/05-De-novo-assembly)
 
