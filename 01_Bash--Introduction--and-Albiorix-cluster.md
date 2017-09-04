@@ -24,9 +24,9 @@ Check full path to working directory
 
 **Entering and leaving folders**
 
-`cd directory_true_path` - Entering
+`cd directory_true_path` - entering
 
-`cd directory_relative_path` - also Entering
+`cd directory_relative_path` - also entering
 
 `cd ..` - leaving the directory for the directory contaning the previous directory  
 
