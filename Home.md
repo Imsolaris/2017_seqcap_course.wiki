@@ -8,7 +8,9 @@ The following project will have separated page for each topic covered on the cou
 The project is meant to be a collaborative between all participants in this workshop, please fill free to complete/complement information, even after the course finishes. 
 
 _**###Topics**_
-* Bash - Introduction  and Albiorix cluster
+
+
+ 
 * What	do the	results	look like?
 * Bait design, orthology assessment
 * De novo assembly
