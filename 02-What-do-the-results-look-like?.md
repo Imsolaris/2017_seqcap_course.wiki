@@ -52,14 +52,14 @@ LEADING:20` - removes low quality bases (base per base) , in this case the minim
 `trimmomatic PE -phred33 ../example_files/single_sample/raw_reads/1085_R1.fastq ../example_files/single_sample/raw_reads/1085_R2.fastq trimmomatic_results/1085_clean_READ1.fastq trimmomatic_results/1085_clean_READ1-single.fastq trimmomatic_results/1085_clean_READ2.fastq trimmomatic_results/1085_clean_READ2-single.fastq ILLUMINACLIP:../example_files/single_sample/1085_adapters.fasta:2:30:10 SLIDINGWINDOW:4:15 LEADING:20 TRAILING:20 CROP:250 HEADCROP:0 MINLEN:40`
 
 
-**The easy way - use SECARP pipeline**
+## **The easy way - use SECARP pipeline**
 
 **_Load SECARP_**
 
 `source activate ` or `source activate secapr_env`
 
 
-**_Running all the samples at once_**
+### **Running all the samples at once**
 
 `secapr clean_reads --input ../example_files/multi_sample/reads/ --config ../example_files/multi_sample/adapter_info.txt --output secapr_results_multi*
 
@@ -68,3 +68,24 @@ LEADING:20` - removes low quality bases (base per base) , in this case the minim
 **Quality control**
 
 To check the quality control is done with fastqc and needs to be done individually per file.
+
+`fastqc -o quality_test_results -f fastq trimmomatic_results/1085_clean_READ1.fastq`
+
+`fastqc -o quality_test_results -f fastq trimmomatic_results/*.fastq ` - well at least this one makes it for all fastq files in trimmomatic_results
+
+Download the files resultant from fastqc analysis to your computer, in using the the command `spc`while using a new terminal. 
+
+
+## **Genome Assembly (de Novo)**
+
+**Using AbySS Assembler**
+
+abyss-pe k=35 name=1085 in=‘../../trimmomatic_results/1085_clean_READ1.fastq ../../trimmomatic_results/1085_clean_READ2.fastq’
+
+
+## **The easy way - use SECARP pipeline**
+
+_Also assemble for many samples with fewer code lines_
+
+`secapr assemble_reads -—input secapr_cleaning_results/ --output contigs_secapr --kmer 35`
+
