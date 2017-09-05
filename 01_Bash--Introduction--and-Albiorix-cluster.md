@@ -120,6 +120,8 @@ But sometimes the command above will not work to kill the screen, so one should 
 
 ## **login to the computer node high mem**
 
+The high_memm consists of one compute node, but has 64 CPU cores and 512Gb of RAM. 2Tb of disk space is available. This queue is suitable for analyses that requires many CPU cores and lots of memory. One can run jobs up to 9 hours without queue!
+
 `$ qlogin -q high_mem` - And request 9 hours by typing "9"
 
 
