@@ -24,21 +24,22 @@ https://lh5.googleusercontent.com/tYat6oQV6-k95GWZnQ7UWDH7-4TAS9dcMs_QzM9oeW8sDR
 -path for the files with the forward and reverse reads
 
  `trimmomatic_results/1085_clean_READ1.fastq trimmomatic_results/1085_clean_READ1-single.fastq trimmomatic_results/1085_clean_READ2.fastq trimmomatic_results/1085_clean_READ2-single.fastq`
-- specifies the output files
+-specifies the output files
 
 `LLUMINACLIP:../example_files/single_sample/1085_adapters.fasta:2:30:10`
-- trims the adapters according to the fasta file with the adapters sequences **"1085_adapters.fasta"** acconding to some parameters (see bellow on the [Trimmomatic manual](http://www.usadellab.org/cms/uploads/supplementary/Trimmomatic/TrimmomaticManual_V0.32.pdf)
+-trims the adapters according to the fasta file with the adapters sequences **"1085_adapters.fasta"** acconding to some parameters (see bellow on the [Trimmomatic manual](http://www.usadellab.org/cms/uploads/supplementary/Trimmomatic/TrimmomaticManual_V0.32.pdf)
 
 `SLIDINGWINDOW:4:15` - Uses a size window, that will be trimmed away if the average quality is inferior of what was specify 
 
 LEADING:20` - removes low quality bases (base per base) , in this case the minimum threshold in quality was 20;
 
 `CROP:250` - It removes sequences with size bigger than specified (250)
- 
-`HEADCROP:0`-  
 
-`MINLEN:40` - 
+´TRAILING:20´ - removes low quality bases at the end. In this case all bases with quality less than 20.
 
+`HEADCROP:0`-  removes a amount of nucleotides at the beginning of the sequence regardless quality. In this case it will not remove size the specified value was **o**
+
+`MINLEN:40` - Removes reads with a length inferior of specified, in this case *40*
 
 **Usage of some of the Tritommatic functions**
 
@@ -51,10 +52,18 @@ LEADING:20` - removes low quality bases (base per base) , in this case the minim
 `trimmomatic PE -phred33 ../example_files/single_sample/raw_reads/1085_R1.fastq ../example_files/single_sample/raw_reads/1085_R2.fastq trimmomatic_results/1085_clean_READ1.fastq trimmomatic_results/1085_clean_READ1-single.fastq trimmomatic_results/1085_clean_READ2.fastq trimmomatic_results/1085_clean_READ2-single.fastq ILLUMINACLIP:../example_files/single_sample/1085_adapters.fasta:2:30:10 SLIDINGWINDOW:4:15 LEADING:20 TRAILING:20 CROP:250 HEADCROP:0 MINLEN:40`
 
 
-**The easy way - use secapr pipeline**
+**The easy way - use SECARP pipeline**
 
-secapr clean_reads --input ../example_files/multi_sample/reads/ --config ../example_files/multi_sample/adapter_info.txt --output secapr_results_multi
+**_Load SECARP_**
 
+`source activate ` or `source activate secapr_env`
+
+
+**_Running all the samples at once_**
+
+`secapr clean_reads --input ../example_files/multi_sample/reads/ --config ../example_files/multi_sample/adapter_info.txt --output secapr_results_multi*
+
+**Note**:SECARP pipeline allow to do analyses of several samples in a simple line of code, making it easier to use than Trimmomatic it self. Check [here](https://github.com/AntonelliLab/seqcap_processor) for more information information
 
 **Quality control**
 
