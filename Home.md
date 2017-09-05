@@ -7,7 +7,7 @@ This project aims to compile information about the practicals/tutorials from the
 The following project will have separated page for each topic covered on the course, and it is meant to go a bit beyond the course with links, and, possibly code/scripts. 
 The project is meant to be a collaborative between all participants in the workshop, please feel free to complete/complement information, even after the course finishes. 
 
-_**###Topics**_
+### Topics
 
 * [00 Illumina sequencing and target capture?](https://github.com/Imsolaris/2017_seqcap_course/wiki/00-Introduction---Before-starting)
 
