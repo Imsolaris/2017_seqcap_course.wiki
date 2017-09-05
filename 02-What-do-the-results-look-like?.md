@@ -15,12 +15,33 @@ https://lh5.googleusercontent.com/tYat6oQV6-k95GWZnQ7UWDH7-4TAS9dcMs_QzM9oeW8sDR
 
 **Brake the code per parts**
 
-`trimmomatic PE -phred33´- starts trimmomatic for pair end sequencing, with quality code phred33
+`trimmomatic PE -phred33`- starts trimmomatic for pair end sequencing, with quality code phred33
+
+`../example_files/single_sample/raw_reads/1085_R1.fastq ../example_files/single_sample/raw_reads/1085_R2.fastq trimmomatic_results/1085_clean_READ1.fastq` - path for the files with the forward and reverse reads
+
+ `trimmomatic_results/1085_clean_READ1.fastq trimmomatic_results/1085_clean_READ1-single.fastq trimmomatic_results/1085_clean_READ2.fastq trimmomatic_results/1085_clean_READ2-single.fastq`- specifies the output files
+`LLUMINACLIP:../example_files/single_sample/1085_adapters.fasta:2:30:10`- trims the adapters according to the fasta file with the adapters sequences **"1085_adapters.fasta"** acconding to some parameters (see bellow on the [Trimmomatic manual](http://www.usadellab.org/cms/uploads/supplementary/Trimmomatic/TrimmomaticManual_V0.32.pdf)
+
+`SLIDINGWINDOW:4:15` - Uses a size window, that will be trimmed away if the average quality is inferior of what was specify 
+
+LEADING:20` - removes low quality bases (base per base) , in this case the minimum threshold in quality was 20;
+
+`CROP:250` - It removes sequences with size bigger than specified (250)
+ 
+`HEADCROP:0`-  
+
+`MINLEN:40` - 
 
 
-**The Full think**
+**Usage of some of the Tritommatic functions**
 
-´trimmomatic PE -phred33 ../example_files/single_sample/raw_reads/1085_R1.fastq ../example_files/single_sample/raw_reads/1085_R2.fastq trimmomatic_results/1085_clean_READ1.fastq trimmomatic_results/1085_clean_READ1-single.fastq trimmomatic_results/1085_clean_READ2.fastq trimmomatic_results/1085_clean_READ2-single.fastq ILLUMINACLIP:../example_files/single_sample/1085_adapters.fasta:2:30:10 SLIDINGWINDOW:4:15 LEADING:20 TRAILING:20 CROP:250 HEADCROP:0 MINLEN:40´
+`ILLUMINACLIP:<fastaWithAdaptersEtc>:<seed mismatches>:<palindrome clip threshold>:<simple clip threshold>:<minAdapterLength>`
+
+`SLIDINGWINDOW:<windowSize>:<requiredQuality>`
+
+**The Full thing**
+
+`trimmomatic PE -phred33 ../example_files/single_sample/raw_reads/1085_R1.fastq ../example_files/single_sample/raw_reads/1085_R2.fastq trimmomatic_results/1085_clean_READ1.fastq trimmomatic_results/1085_clean_READ1-single.fastq trimmomatic_results/1085_clean_READ2.fastq trimmomatic_results/1085_clean_READ2-single.fastq ILLUMINACLIP:../example_files/single_sample/1085_adapters.fasta:2:30:10 SLIDINGWINDOW:4:15 LEADING:20 TRAILING:20 CROP:250 HEADCROP:0 MINLEN:40`
 
 
 **The easy way - use secapr pipeline**
