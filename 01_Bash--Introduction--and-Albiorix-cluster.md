@@ -118,6 +118,11 @@ But sometimes the command above will not work to kill the screen, so one should 
 
 `screen -ls´ - gives all screen existent and if you are attached to a screen or not 
 
+## **login to the computer node high mem**
+
+`$ qlogin -q high_mem` - And request 9 hours by typing "9"
+
+
 ## **More about Albiorix**
 
 [_Manual for Albiorix_](http://albiorix.bioenv.gu.se/web/site/manual.html)
