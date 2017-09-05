@@ -96,6 +96,14 @@ copy files with `scp` command: `scp -r stud*XX*@albiorix.bioenv.gu.se:/home/stud
 
 An alternative to up and download files/directories is to use a graphical interface software to connect servers, such as: [Cyberduck](https://cyberduck.io/?l=en)
 
+## **Screen**
+
+Screen allows one to start an analysis, and to close the computer you are using and leaving the analysis running without being logged in. 
+
+`screen` - start a screen, and it is nice if you only will run one analysis 
+
+For multiple analysis it is nice to have several screens, with relatable names, and that is done by - `screen -S screen_name`
+
 ## **More about Albiorix**
 
 [_Manual for Albiorix_](http://albiorix.bioenv.gu.se/web/site/manual.html)
