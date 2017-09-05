@@ -10,9 +10,9 @@ If the sequence was pair ended (sequenced both forward and reverse) then one sho
 Ok, you got your data. But how much of the reads have quality high enough to be used? And How many of this reads are over or under represented? Do the reads have the right size? How to trim out the adapters?
 
 **schema of the steps (with software example)**
-file:///Users/raquelpereira/Google%20Drive/COURSES/Presentation1.jpg
+https://drive.google.com/file/d/0B5VOzuCPoTRzQXFaMGpfM1J4S2c/view?usp=sharing
 
-## **Trimmomatic to trim the adapter and **
+## **Trimmomatic to trim the adapter and**
 
 **Brake the code per parts**
 
