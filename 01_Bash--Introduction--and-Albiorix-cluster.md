@@ -44,7 +44,7 @@ Check full path to working directory
 
 `"program_">  output_file` - creates a file names "output_file" with the output of the "program_a" instead of printing it on the command line
 
-´vi file1´ - opens the "file1" and by typing "I" one can change the file (insert mode), ´esc´ to lead insert mode. To leave and save type `wq`
+´vi file1´- opens the "file1" and by typing "I" one can change the file (insert mode), ´esc´ to lead insert mode. To leave and save type `wq`
  
 ### **changing names**
 
