@@ -10,17 +10,24 @@ If the sequence was pair ended (sequenced both forward and reverse) then one sho
 Ok, you got your data. But how much of the reads have quality high enough to be used? And How many of this reads are over or under represented? Do the reads have the right size? How to trim out the adapters?
 
 **schema of the steps (with software example)**
+
 https://lh5.googleusercontent.com/tYat6oQV6-k95GWZnQ7UWDH7-4TAS9dcMs_QzM9oeW8sDRTY_KGnfUGJDzKWaF7rikVYseZ7qQ_Ip2Y=w1440-h729
+
+
 ## **Trimmomatic to trim the adapter and**
 
 **Brake the code per parts**
 
 `trimmomatic PE -phred33`- starts trimmomatic for pair end sequencing, with quality code phred33
 
-`../example_files/single_sample/raw_reads/1085_R1.fastq ../example_files/single_sample/raw_reads/1085_R2.fastq trimmomatic_results/1085_clean_READ1.fastq` - path for the files with the forward and reverse reads
+`../example_files/single_sample/raw_reads/1085_R1.fastq ../example_files/single_sample/raw_reads/1085_R2.fastq trimmomatic_results/1085_clean_READ1.fastq`
+-path for the files with the forward and reverse reads
 
- `trimmomatic_results/1085_clean_READ1.fastq trimmomatic_results/1085_clean_READ1-single.fastq trimmomatic_results/1085_clean_READ2.fastq trimmomatic_results/1085_clean_READ2-single.fastq`- specifies the output files
-`LLUMINACLIP:../example_files/single_sample/1085_adapters.fasta:2:30:10`- trims the adapters according to the fasta file with the adapters sequences **"1085_adapters.fasta"** acconding to some parameters (see bellow on the [Trimmomatic manual](http://www.usadellab.org/cms/uploads/supplementary/Trimmomatic/TrimmomaticManual_V0.32.pdf)
+ `trimmomatic_results/1085_clean_READ1.fastq trimmomatic_results/1085_clean_READ1-single.fastq trimmomatic_results/1085_clean_READ2.fastq trimmomatic_results/1085_clean_READ2-single.fastq`
+- specifies the output files
+
+`LLUMINACLIP:../example_files/single_sample/1085_adapters.fasta:2:30:10`
+- trims the adapters according to the fasta file with the adapters sequences **"1085_adapters.fasta"** acconding to some parameters (see bellow on the [Trimmomatic manual](http://www.usadellab.org/cms/uploads/supplementary/Trimmomatic/TrimmomaticManual_V0.32.pdf)
 
 `SLIDINGWINDOW:4:15` - Uses a size window, that will be trimmed away if the average quality is inferior of what was specify 
 
