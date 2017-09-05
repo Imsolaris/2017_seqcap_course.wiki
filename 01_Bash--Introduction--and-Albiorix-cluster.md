@@ -104,6 +104,34 @@ Screen allows one to start an analysis, and to close the computer you are using 
 
 For multiple analysis it is nice to have several screens, with relatable names, and that is done by - `screen -S screen_name`
 
+To detach the screen use ´CTRL+A+B
+
+'screen -r name_screen' - To re-attach the screen use 
+
+'CTRL + D' - to kill a screen 
+
+But sometimes the command above will not work to kill the screen, so one should try
+
+`screen -S screen1 -X quit` - to kill "screen1"
+
+`screen -S * -X quit` - to kill all screens
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ## **More about Albiorix**
 
 [_Manual for Albiorix_](http://albiorix.bioenv.gu.se/web/site/manual.html)
