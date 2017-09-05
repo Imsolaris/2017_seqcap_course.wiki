@@ -4,7 +4,7 @@
 
 **Note:** If you are working in win environment, you will need to install a bash shell, such as: [MobaXtrem](http://mobaxterm.mobatek.net) or [Cygwin](https://www.cygwin.com)
 
-### **_Bash Basic cookbook_**
+## **Bash Basic cookbook**
 
 Check full path to working directory
 
@@ -30,13 +30,13 @@ Check full path to working directory
 
 `cd ..` - leaving the directory for the directory contaning the previous directory  
 
-## **Removing file or directory**
+### **Removing file or directory**
 
 `rm file_a` - removes file_a
 
 `rm -r directory1` - removes the directory1, note that the flag "recursively"  `-r` allows to remove directories
 
-## **creating file**
+### **creating file**
 
 `touch my_file` - creates empty file named "my_file"
 
@@ -44,7 +44,7 @@ Check full path to working directory
 
 `"program_">  output_file` - creates a file names "output_file" with the output of the "program_a" instead of printing it on the command line
  
-## **changing names**
+### **changing names**
 
 `mv file1 file2` - file1 is now called file2
 
@@ -52,7 +52,7 @@ Check full path to working directory
 
 `mv file1 directory1` - moves file1 to directory1 
 
-## **copy/moving files**
+### **copy/moving files**
 
 `cp file1 full_path_directory1` - copies "file1" to "directory1"
 
@@ -60,7 +60,7 @@ Check full path to working directory
 
 `cp -r * full_path_directory1` - copies all files (`*`) and Directories (`-r`) from working directory to "directory1"
 
-## **Bash scripts**
+### **Bash scripts**
 
 Bash is a language, therefore it is possible to creat scripts, in a text file to run the commands, instead of write it directly on the command line. This allows one to save the scripts as documentations of a certain analysis. 
 The script as the following structure 
@@ -96,7 +96,7 @@ copy files with `scp` command: `scp -r stud*XX*@albiorix.bioenv.gu.se:/home/stud
 
 An alternative to up and download files/directories is to use a graphical interface software to connect servers, such as: [Cyberduck](https://cyberduck.io/?l=en)
 
-## *More about Albiorix*
+## **More about Albiorix**
 
 [_Manual for Albiorix_](http://albiorix.bioenv.gu.se/web/site/manual.html)
 
