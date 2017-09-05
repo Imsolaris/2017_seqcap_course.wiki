@@ -43,6 +43,8 @@ Check full path to working directory
 `echo hello world > my_file` - creates a file named "my_file" with "Hello world inside"
 
 `"program_">  output_file` - creates a file names "output_file" with the output of the "program_a" instead of printing it on the command line
+
+´vi file1´ - opens the "file1" and by typing "I" one can change the file (insert mode), ´esc´ to lead insert mode. To leave and save type `wq`
  
 ### **changing names**
 
@@ -59,6 +61,7 @@ Check full path to working directory
 `cp* full_path_directory1` - copies all files (`*`) from working directory to "directory1"
 
 `cp -r * full_path_directory1` - copies all files (`*`) and Directories (`-r`) from working directory to "directory1"
+
 
 ### **Bash scripts**
 
