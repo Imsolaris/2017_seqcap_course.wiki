@@ -1,5 +1,16 @@
+# **Raw data - Spooky**
+![](https://www.safaribooksonline.com/library/view/bioinformatics-with-r/9781783283132/graphics/3132OS_08_03.jpg)
+
+After all the lab work, and some waiting time, one finally receives the raw data. This data should be in **fastq**, which is pretty unreadable, but it incapsulates but the sequences and the quality of each nucleotide.
+
+If the sequence was pair ended (sequenced both forward and reverse) then one should have two files fastq: one with all sequences forward and other with the reverse sequences. Additionally, it must have at least one fasta file with the sequences of all adapters.
 
 # **You got your raw reads - now what?** 
+
+Ok, you got your data. But how much of the reads have quality high enough to be used? And How many of this reads are over or under represented? Do the reads have the right size? How to trim out the adapters?
+
+**schema of the steps (with software example)**
+file:///Users/raquelpereira/Google%20Drive/COURSES/Presentation1.jpg
 
 ## **Trimmomatic to trim the adapter and **
 
