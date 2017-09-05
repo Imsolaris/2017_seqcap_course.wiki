@@ -78,7 +78,7 @@ Download the files resultant from fastqc analysis to your computer, in using the
 
 ## **Genome Assembly (de Novo)**
 
-##**_Looking for more informations on Bruijn graphs- any help would be nice_**
+## **_Looking for more informations on Bruijn graphs- any help would be nice_**
 
 **Using AbySS Assembler**
 
