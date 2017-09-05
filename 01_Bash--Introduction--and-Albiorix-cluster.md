@@ -108,7 +108,7 @@ To detach the screen use ´CTRL+A+B
 
 'screen -r name_screen' - To re-attach the screen use 
 
-'CTRL + D' - to kill a screen 
+'CTRL + D' - to kill a screen
 
 But sometimes the command above will not work to kill the screen, so one should try
 
@@ -116,21 +116,7 @@ But sometimes the command above will not work to kill the screen, so one should 
 
 `screen -S * -X quit` - to kill all screens
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+`screen -ls´ - gives all screen existent and if you are attached to a screen or not 
 
 ## **More about Albiorix**
 
