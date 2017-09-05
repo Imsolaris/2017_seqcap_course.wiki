@@ -80,7 +80,7 @@ Download the files resultant from fastqc analysis to your computer, in using the
 
 **Using AbySS Assembler**
 
-abyss-pe k=35 name=1085 in=‘../../trimmomatic_results/1085_clean_READ1.fastq ../../trimmomatic_results/1085_clean_READ2.fastq’
+`abyss-pe k=35 name=1085 in=‘../../trimmomatic_results/1085_clean_READ1.fastq ../../trimmomatic_results/1085_clean_READ2.fastq`
 
 
 ## **The easy way - use SECARP pipeline**
