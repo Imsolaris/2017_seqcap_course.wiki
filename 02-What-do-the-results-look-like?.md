@@ -1,8 +1,5 @@
-No idea, I am student too.
 
-To whom is reading this right now, feel free to fill this up.
-
-
+# **You got your raw reads - now what?** 
 
 ## **Trimmomatic to trim the adapter and **
 
