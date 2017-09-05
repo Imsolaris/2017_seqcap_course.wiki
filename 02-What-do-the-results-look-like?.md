@@ -78,6 +78,8 @@ Download the files resultant from fastqc analysis to your computer, in using the
 
 ## **Genome Assembly (de Novo)**
 
+##**_Looking for more informations on Bruijn graphs- any help would be nice_**
+
 **Using AbySS Assembler**
 
 `abyss-pe k=35 name=1085 in=‘../../trimmomatic_results/1085_clean_READ1.fastq ../../trimmomatic_results/1085_clean_READ2.fastq`
@@ -88,4 +90,3 @@ Download the files resultant from fastqc analysis to your computer, in using the
 _Also assemble for many samples with fewer code lines_
 
 `secapr assemble_reads -—input secapr_cleaning_results/ --output contigs_secapr --kmer 35`
-
