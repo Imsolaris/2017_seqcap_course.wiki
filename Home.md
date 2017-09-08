@@ -13,7 +13,7 @@ The project is meant to be a collaborative between all participants in the works
 
 * [01 Bash Introduction and Albiorix cluster](https://github.com/Imsolaris/2017_seqcap_course/wiki/01_Bash--Introduction--and-Albiorix-cluster) 
 
-* [02 What do the results look like?](https://github.com/Imsolaris/2017_seqcap_course/wiki/02-What-do-the-results-look-like%)
+* [02 What do the results look like?](https://github.com/Imsolaris/2017_seqcap_course/wiki/02-What-do-the-results-look-like%3F)
 
 * [03 Bait design, orthology assessment](https://github.com/Imsolaris/2017_seqcap_course/wiki/03-Bait-design,-orthology-assessment)
 
