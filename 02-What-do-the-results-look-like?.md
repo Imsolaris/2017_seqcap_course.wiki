@@ -49,21 +49,20 @@ LEADING:20` - removes low quality bases (base per base) , in this case the minim
 
 **The Full thing**
 
+
 `trimmomatic PE -phred33 ../example_files/single_sample/raw_reads/1085_R1.fastq ../example_files/single_sample/raw_reads/1085_R2.fastq trimmomatic_results/1085_clean_READ1.fastq trimmomatic_results/1085_clean_READ1-single.fastq trimmomatic_results/1085_clean_READ2.fastq trimmomatic_results/1085_clean_READ2-single.fastq ILLUMINACLIP:../example_files/single_sample/1085_adapters.fasta:2:30:10 SLIDINGWINDOW:4:15 LEADING:20 TRAILING:20 CROP:250 HEADCROP:0 MINLEN:40`
 
+## **The easy way - use SECAPR pipeline**
 
-## **The easy way - use SECARP pipeline**
-
-**_Load SECARP_**
+**_Load SECAPR_**
 
 `source activate ` or `source activate secapr_env`
-
 
 ### **Running all the samples at once**
 
 `secapr clean_reads --input ../example_files/multi_sample/reads/ --config ../example_files/multi_sample/adapter_info.txt --output secapr_results_multi*
 
-**Note**:SECARP pipeline allow to do analyses of several samples in a simple line of code, making it easier to use than Trimmomatic it self. Check [here](https://github.com/AntonelliLab/seqcap_processor) for more information information
+**Note**:SECAPR pipeline allow to do analyses of several samples in a simple line of code, making it easier to use than Trimmomatic it self. Check [here](https://github.com/AntonelliLab/seqcap_processor) for more information information
 
 **Quality control**
 
@@ -75,7 +74,6 @@ To check the quality control is done with fastqc and needs to be done individual
 
 Download the files resultant from fastqc analysis to your computer, in using the the command `spc`while using a new terminal. 
 
-
 ## **Genome Assembly (de Novo)**
 
 ## **_Looking for more informations on Bruijn graphs- any help would be nice_**
@@ -84,8 +82,7 @@ Download the files resultant from fastqc analysis to your computer, in using the
 
 `abyss-pe k=35 name=1085 in=‘../../trimmomatic_results/1085_clean_READ1.fastq ../../trimmomatic_results/1085_clean_READ2.fastq`
 
-
-## **The easy way - use SECARP pipeline**
+## **The easy way - use SECAPR pipeline**
 
 _Also assemble for many samples with fewer code lines_
 
